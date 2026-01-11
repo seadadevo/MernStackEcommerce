@@ -17,7 +17,7 @@ export const sendVerifyEmail = async (token, email) => {
     })
 
     const info = await transporter.sendMail({
-            from: `"Ekart Shop" <${process.env.MAIL_USER}>`,
+            from: `"ُEcommerce Shop" <${process.env.MAIL_USER}>`,
             to: email,
             subject: "Email Verification ✔",
             text: `Hi! There,
